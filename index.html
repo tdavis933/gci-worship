@@ -109,6 +109,8 @@ dialog::backdrop{background:#0008}dialog h2{font-size:22px;margin-bottom:12px}di
 #toast{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);background:#0e1a24;color:#fff;border-radius:10px;padding:8px 16px;display:flex;gap:12px;align-items:center;width:max-content;max-width:calc(100vw - 32px);z-index:9}
 #toast button{background:none;color:var(--pop);font-weight:700;padding:0 6px}
 @media(max-width:820px){body{grid-template-columns:minmax(0,1fr)}#view{display:none}body.open #view{display:flex}body.open #side{display:none}#back{display:block}.four{grid-template-columns:1fr 1fr}#bar{gap:5px;padding-inline:6px}#bar button{padding:0 9px;font-size:15px;flex:none}#bar .key{flex:none}#bar .key button{padding:0 4px;min-width:40px}#top{padding:8px 10px}#top h2{font-size:19px}}
+/* iPhone and iPad Home Screen app: keep clear of the blurred strip under the clock */
+@supports (-webkit-touch-callout:none){@media (display-mode:standalone){#brand{padding-top:46px}#top{padding-top:42px}}}
 </style>
 <main id="view">
 <div id="top"><button id="back" aria-label="Back to list">‹ Back</button><div><h2 id="ttl"></h2><p id="sub"></p></div><button id="prev" aria-label="Previous song in set">‹</button><button id="next" aria-label="Next song in set">›</button></div>
